@@ -1,0 +1,19 @@
+{
+  "name": "decodelabs-project2-backend-api",
+  "version": "1.0.0",
+  "description": "DecodeLabs Industrial Training Kit - Project 2: Backend API Development (Task Manager REST API)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/api.test.js"
+  },
+  "keywords": ["rest-api", "express", "nodejs", "backend", "decodelabs"],
+  "author": "Numaira",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  }
+}
